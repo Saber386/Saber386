@@ -9,8 +9,6 @@ Computer science student in India, working on defensive security and Linux.
 **Contributing to**
 - [maigret](https://github.com/soxoj/maigret/pulls?q=is%3Apr+author%3ASaber386) and [sherlock](https://github.com/sherlock-project/sherlock/pulls?q=is%3Apr+author%3ASaber386): fixing false positives and broken site checks
 
-**Before this:** intern at Reliance, Governance, Risk and Compliance and Incident Response
-
 **GitHub activity**
 
 Measured across all public and private repositories since May 2025 (checked 31 December 2026).
