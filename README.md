@@ -11,13 +11,13 @@ Computer science student in India, working on defensive security and Linux.
 
 **GitHub activity**
 
-Measured across all public and private repositories since May 2025 (checked 31 December 2026).
+Measured across all public and private repositories since May 2025 (checked 1 January 2027).
 
 | Metric | Lifetime Total | Breakdown |
 |---|---|---|
 | **Merged pull requests** | **12** | 8 to other projects · 4 to my own |
-| **Commits & private contributions** | **283** | 235 public commits · 48 private contributions |
-| **Total GitHub contributions** | **318** | 270 public · 48 private |
+| **Commits & private contributions** | **287** | 239 public commits · 48 private contributions |
+| **Total GitHub contributions** | **322** | 274 public · 48 private |
 
 [Website](https://saber386.github.io) · [LinkedIn](https://www.linkedin.com/in/abhinavtiwary400)
 
